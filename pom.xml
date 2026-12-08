@@ -35,13 +35,13 @@
         <!-- Test stack -->
         <selenium.version>4.54.0</selenium.version>
         <testng.version>7.12.0</testng.version>
-        <rest-assured.version>6.3.0</rest-assured.version>
+        <rest-assured.version>7.0.0</rest-assured.version>
         <assertj.version>3.27.7</assertj.version>
         <jackson.version>2.23.0</jackson.version>
         <slf4j.version>2.0.20</slf4j.version>
         <logback.version>1.6.8</logback.version>
         <allure.version>3.2.0</allure.version>
-        <datafaker.version>2.7.0</datafaker.version>
+        <datafaker.version>3.0.0</datafaker.version>
 
         <!-- Application under test -->
         <h2.version>2.5.252</h2.version>
@@ -92,6 +92,12 @@
             <dependency>
                 <groupId>io.rest-assured</groupId>
                 <artifactId>json-schema-validator</artifactId>
+                <version>${rest-assured.version}</version>
+            </dependency>
+            <!-- REST Assured 7 no longer bundles a path engine: jsonPath(), path(..) and body(path, ..) need json-path-gpath. -->
+            <dependency>
+                <groupId>io.rest-assured</groupId>
+                <artifactId>json-path-gpath</artifactId>
                 <version>${rest-assured.version}</version>
             </dependency>
             <dependency>
