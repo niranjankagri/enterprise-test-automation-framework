@@ -29,6 +29,10 @@ jobs:
           distribution: temurin
           java-version: "17"
           cache: maven
+          # Restore only. This build runs neither `clean` nor the tests, and it finishes before the
+          # main pipeline: the cache it saved had no clean plugin, and because a cache key is written
+          # once, every later job downloaded the missing plugins from Maven Central on each run.
+          cache-read-only: true
       - name: Initialize CodeQL
         uses: github/codeql-action/init@v4
         with:
