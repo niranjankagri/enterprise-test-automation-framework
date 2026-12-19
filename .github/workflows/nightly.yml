@@ -99,6 +99,8 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: results-grid-firefox
+          # A re-run replaces the artifact of the earlier attempt; otherwise a later job could read the old one
+          overwrite: true
           path: |
             automation/target/allure-results
             automation/target/screenshots
@@ -110,6 +112,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: coverage-grid-${{ github.sha }}
+          overwrite: true
           path: |
             automation/target/container-coverage/demo-app.exec
             automation/target/jacoco.exec

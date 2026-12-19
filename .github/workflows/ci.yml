@@ -38,6 +38,8 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: coverage-unit
+          # A re-run replaces the artifact of the earlier attempt; otherwise a later job could read the old one
+          overwrite: true
           path: |
             automation/target/jacoco.exec
             automation/target/coverage-source.sha
@@ -48,6 +50,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: results-unit
+          overwrite: true
           path: automation/target/allure-results
           if-no-files-found: warn
           retention-days: 30
@@ -128,6 +131,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: java-coverage-reports
+          overwrite: true
           path: |
             demo-app/target/site/jacoco
             automation/target/site/jacoco
