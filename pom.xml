@@ -34,7 +34,7 @@
 
         <!-- Test stack -->
         <selenium.version>4.55.0</selenium.version>
-        <testng.version>7.12.0</testng.version>
+        <testng.version>7.13.0</testng.version>
         <rest-assured.version>7.0.1</rest-assured.version>
         <assertj.version>3.27.7</assertj.version>
         <jackson.version>2.23.1</jackson.version>
@@ -44,7 +44,7 @@
         <datafaker.version>3.0.0</datafaker.version>
 
         <!-- Application under test -->
-        <h2.version>2.5.252</h2.version>
+        <h2.version>2.6.260</h2.version>
 
         <!-- Plugins -->
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>

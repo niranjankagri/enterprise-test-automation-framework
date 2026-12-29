@@ -48,19 +48,19 @@ A production-style test automation platform for a web application that has a **U
 | Area | Technology |
 |---|---|
 | Language / build | Java 17, Maven (multi-module) |
-| Test runner | TestNG 7.12.0 |
-| UI | Selenium 4.51.0 |
-| API | REST Assured 7.0.0 (JDK HTTP client, GPath via json-path-gpath), Jackson 2.23.0, JSON Schema validator |
+| Test runner | TestNG 7.13.0 |
+| UI | Selenium 4.55.0 |
+| API | REST Assured 7.0.1 (JDK HTTP client, GPath via json-path-gpath), Jackson 2.23.1, JSON Schema validator |
 | Database | JDBC, H2 |
 | Assertions | AssertJ |
 | Test data | Datafaker, JSON, CSV |
 | Logging | SLF4J + Logback |
-| Reporting | Allure 3.0.0 (allure-testng) |
+| Reporting | Allure 3.2.0 (allure-testng) |
 | Containers / CI | Docker, docker compose, Selenium Grid, GitHub Actions, Dependabot |
 
 ## 2. Quick start
 
-Requirements: JDK 17 or newer, Chrome or Edge (Selenium Manager downloads drivers, and can download Firefox). Node.js only for the Allure command line. The Maven Wrapper pins Maven 3.10.0, so a separate Maven installation is not required.
+Requirements: JDK 17 or newer, Chrome or Edge (Selenium Manager downloads drivers, and can download Firefox). Node.js only for the Allure command line. The Maven Wrapper pins Maven 3.10.3, so a separate Maven installation is not required.
 
 ```bash
 git clone https://github.com/niranjankagri/enterprise-test-automation-framework.git
