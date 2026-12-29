@@ -27,7 +27,7 @@ RUN set -e; \
     test "$(echo "$agents" | wc -l)" -eq 1 || { echo "Expected one JaCoCo agent jar, found: $agents"; exit 1; }; \
     cp "$agents" /workspace/jacocoagent.jar
 
-FROM eclipse-temurin:17.0.21.1_2-jre-noble@sha256:115348f555cbf3025f5e4815e942538d642038a74976b6236cd6130f3b039004 AS app
+FROM eclipse-temurin:17.0.21.1_2-jre-noble@sha256:f6a19c1962bad247c71c7a265ea3bd4798a09791fd09b5b43ef91cca6c70902e AS app
 WORKDIR /app
 COPY --from=build /workspace/demo-app/target/demo-app.jar ./demo-app.jar
 # JaCoCo runtime agent, same version as jacoco-maven-plugin in the parent POM (copied in the build stage)
